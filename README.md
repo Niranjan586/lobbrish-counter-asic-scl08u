@@ -29,17 +29,22 @@ A **4-bit synchronous up/down binary counter ASIC** (**Lobbrish**, `counter_4bit
 
 ### 1. Full-Chip GDSII Layout (`2.0 × 2.0 mm`, Top Cell `OS0400`)
 <p align="center">
-  <img src="assets/02_chip_full_layout_annotated.png" width="48%" alt="Annotated Full Chip GDSII Layout"/>
-  <img src="assets/03_klayout_layout_view.png" width="48%" alt="KLayout Full Chip Layout View"/>
+  <img src="assets/01_chip_full_layout.png" width="48%" alt="Full Chip GDSII Layout"/>
+  <img src="assets/02_os0400_corner_detail.png" width="48%" alt="OS0400 Silicon Number and SCL Logo Corner Detail"/>
 </p>
 
-### 2. Counter Architecture & OpenSTA / Cell Breakdown
+### 2. Core Standard-Cell Placement & OpenSTA / Cell Breakdown
 <p align="center">
-  <img src="assets/01_architecture_diagram.png" width="52%" alt="OS0400 Lobbrish Architecture Diagram"/>
-  <img src="assets/06_timing_and_cell_breakdown.png" width="46%" alt="Lobbrish Synthesis & OpenSTA Breakdown"/>
+  <img src="assets/02b_lobbrish_core_cells.png" width="44%" alt="Core Standard Cells & Routing"/>
+  <img src="assets/06_timing_and_cell_breakdown.png" width="54%" alt="Lobbrish Synthesis & OpenSTA Breakdown"/>
 </p>
 
-### 3. Post-Layout SDF Simulation Waveform & Full-Chip LVS Verification
+### 3. Top-Level Counter Architecture (`counter_4bit`)
+<p align="center">
+  <img src="assets/01_architecture_diagram.png" width="96%" alt="OS0400 Lobbrish Architecture Diagram"/>
+</p>
+
+### 4. Post-Layout SDF Simulation Waveform & Full-Chip LVS Verification
 <p align="center">
   <img src="assets/05_postlayout_waveform.png" width="51%" alt="Post-Layout Waveform"/>
   <img src="assets/04_lvs_verification.png" width="47%" alt="KLayout LVS Verification"/>
