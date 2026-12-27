@@ -1,0 +1,16 @@
+{
+    "DESIGN_NAME": "counter_4bit",
+    "DESIGN_TOP_CELL_NAME": "counter_4bit",
+    "VERILOG_FILES": [
+        "dir::1_RTL/counter_4bit.v"
+    ],
+    "DIE_AREA": "0 0 1000 1000",
+    "CORE_AREA": "150 150 850 850",
+    "CLOCK_PERIOD": 100,
+    "CLOCK_PORT": "clk",
+    "CLOCK_NET": "ref::$CLOCK_PORT",
+    "RUN_CTS": true,
+    "PL_TARGET_DENSITY": 0.2,
+    "FP_PIN_ORDER_CFG": "dir::pin_order.cfg",
+    "FP_PDN_SKIPTRIM": true
+}

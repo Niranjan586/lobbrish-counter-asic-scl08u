@@ -1,0 +1,5 @@
+$ iverilog -gspecify -Tmax -o tb_counter_4bit_sys.vvp cp8d.v counter_4bit_sys.v tb_counter_4bit.v
+$ vvp tb_counter_4bit_sys.vvp
+VCD info: dumpfile tb_counter_4bit.vcd opened for output.
+PASS: All 4-bit counter pre-layout checks passed!
+/home/niranjan-r/PDK/SCL_0.8 µm PDK/SCL_CP8D_PDK_v1/digital_cp8d/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/project_scl_cp8d/sample_project_files_cp8d/4B_synthesis_netlist_sim/tb_prelay_sim/tb_counter_4bit.v:105: $finish called at 3000000 (1ps)

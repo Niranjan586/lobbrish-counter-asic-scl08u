@@ -1,0 +1,16 @@
+SCL 0.8um (scl_cp8d) Tape-Out GDS MD5 Checksum Report
+Silicon Number / Top Cell: OS0400
+Design: 4-bit Synchronous Up/Down Counter (counter_4bit / lobbrish)
+Die Size: 2.0 mm x 2.0 mm (Origin: 0, 0)
+Silicon Number Block (OS0400_SN) Bottom-Left: (0.06 mm, 0.14 mm) [(60 um, 140 um), near OS_SCL_logo]
+Date: 2026-12-05T15:11:39+05:30
+
+MD5 Checksums:
+31679a89db2d6f671139fe0b269bbca4  OS0400_counter_05122026_v0.gds
+fe1f2e875fd9e180ede0f1cc501f0c87  OS0400.gds
+e4b32c3a1dfdd2439eb2075e1abf3b4f  OS0400_flat.gds
+
+File Sizes (bytes):
+1134774  OS0400_counter_05122026_v0.gds
+368238  OS0400.gds
+1134774  OS0400_flat.gds

@@ -1,0 +1,8 @@
+KLayout Full-Chip LVS Result — OS0400 (scl_cp8d)
+Top Cell: OS0400
+GDS: OS0400_counter_05122026_v0.gds
+Reference CDL: OS0400.cdl
+Run Date: 2026-12-23 14:55:09 +0530
+Total Run Time: 0.735486 seconds
+Result: INFO : Congratulations! Netlists match.
+Screenshot Evidence: assets/04_lvs_verification.png

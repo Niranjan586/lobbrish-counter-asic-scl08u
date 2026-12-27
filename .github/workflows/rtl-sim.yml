@@ -1,0 +1,30 @@
+name: RTL Simulation & GDSII Integrity Check
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Icarus Verilog
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y iverilog
+
+      - name: Compile and Run RTL Self-Checking Testbench
+        run: |
+          mkdir -p /tmp/lobbrish_sim
+          iverilog -g2001 -Wall -o /tmp/lobbrish_sim/sim.vvp rtl/counter_4bit.v tb/tb_counter_4bit.v
+          cd /tmp/lobbrish_sim && vvp sim.vvp | tee sim.log
+          grep -q "PASS: All 4-bit counter pre-layout checks passed!" /tmp/lobbrish_sim/sim.log
+
+      - name: Verify Signoff GDSII MD5 Integrity
+        run: |
+          cd layout && md5sum -c OS0400_counter_05122026_v0_md5.txt

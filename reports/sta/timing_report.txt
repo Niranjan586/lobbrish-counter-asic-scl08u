@@ -1,0 +1,60 @@
+Startpoint: _57_ (rising edge-triggered flip-flop clocked by CLK)
+Endpoint: _57_ (rising edge-triggered flip-flop clocked by CLK)
+Path Group: CLK
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock CLK (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ _57_/C (DFCL11)
+   2.59    2.59 ^ _57_/QB (DFCL11)
+   0.66    3.25 v _33_/OUT1 (MX2100)
+   0.63    3.88 ^ _34_/OUT1 (INVR00)
+   0.00    3.88 ^ _57_/D (DFCL11)
+           3.88   data arrival time
+
+   0.00    0.00   clock CLK (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+           0.00 ^ _57_/C (DFCL11)
+   0.47    0.47   library hold time
+           0.47   data required time
+---------------------------------------------------------
+           0.47   data required time
+          -3.88   data arrival time
+---------------------------------------------------------
+           3.41   slack (MET)
+
+
+Startpoint: _57_ (rising edge-triggered flip-flop clocked by CLK)
+Endpoint: _59_ (rising edge-triggered flip-flop clocked by CLK)
+Path Group: CLK
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock CLK (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ _57_/C (DFCL11)
+   4.06    4.06 ^ _57_/Q (DFCL11)
+   0.88    4.94 v _43_/OUT1 (ADNR00)
+   2.34    7.28 ^ _44_/OUT1 (XNR200)
+   0.75    8.03 v _46_/OUT1 (MX2100)
+   1.16    9.19 ^ _47_/OUT1 (AOI400)
+   0.00    9.19 ^ _59_/D (DFCL11)
+           9.19   data arrival time
+
+ 100.00  100.00   clock CLK (rise edge)
+   0.00  100.00   clock network delay (ideal)
+   0.00  100.00   clock reconvergence pessimism
+         100.00 ^ _59_/C (DFCL11)
+  -0.65   99.35   library setup time
+          99.35   data required time
+---------------------------------------------------------
+          99.35   data required time
+          -9.19   data arrival time
+---------------------------------------------------------
+          90.17   slack (MET)
+
+
