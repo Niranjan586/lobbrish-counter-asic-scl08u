@@ -63,7 +63,7 @@ lobbrish-counter-asic-scl08u/
 ├── scripts/
 │   ├── openlane/             # config.json, pin_order.cfg & OpenLane/OpenROAD TCL flow scripts
 │   └── klayout/              # def2gds.py, integrate_padframe.py, verilog2spice.py
-├── layout/                   # Signoff GDSII (OS0400_counter_05122026_v0.gds) & MD5 checksum
+├── layout/                   # Signoff & core GDSII (OS0400_counter_05122026_v0.gds, counter_4bit.gds), DRC & MD5
 └── reports/                  # Yosys synthesis, OpenSTA timing, DRC/LVS & simulation logs
 ```
 
